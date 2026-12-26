@@ -10,3 +10,4 @@ p,ul{margin:.5rem 0}ul{padding-left:1.4rem}
 a{color:var(--link);overflow-wrap:anywhere}
 .sub,footer{color:var(--sub);font-size:.9rem}
 footer{border-top:1px solid var(--line);padding-top:1rem;padding-bottom:3rem}
+@media print{:root{--bg:#fff}h2{break-after:avoid}main{padding-top:0}}
